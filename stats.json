@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:05:31.901Z",
+  "generatedAt": "2026-12-11T03:05:42.249Z",
   "projects": {
     "DuckGrades": {
       "stars": 1,
@@ -7,23 +7,23 @@
     },
     "maarv.dev": {
       "stars": 0,
-      "updatedAt": "2026-12-09T03:05:31Z"
+      "updatedAt": "2026-12-10T03:05:33Z"
     },
     "rotmg-player-stats": {
       "stars": 0,
-      "updatedAt": "2026-12-10T02:46:00Z"
+      "updatedAt": "2026-12-11T02:46:57Z"
     },
     "cc-cedict-yomitan": {
       "stars": 46,
-      "updatedAt": "2026-12-10T00:33:31Z"
+      "updatedAt": "2026-12-11T00:33:42Z"
     },
     "wordshk-yomitan": {
       "stars": 20,
-      "updatedAt": "2026-12-10T00:24:14Z"
+      "updatedAt": "2026-12-11T00:25:33Z"
     },
     "pixiv-yomitan": {
       "stars": 77,
-      "updatedAt": "2026-12-10T00:12:48Z"
+      "updatedAt": "2026-12-11T00:13:47Z"
     },
     "lolibrary-links": {
       "stars": 0,
@@ -43,7 +43,7 @@
     },
     "pixiv-dump": {
       "stars": 18,
-      "updatedAt": "2026-12-10T02:48:48Z"
+      "updatedAt": "2026-12-10T08:41:00Z"
     },
     "EReaders-for-Language-Learning": {
       "stars": 2,
@@ -66,7 +66,7 @@
       "updatedAt": "2026-03-18T05:31:23Z"
     },
     "yomitan": {
-      "stars": 2991,
+      "stars": 2992,
       "updatedAt": "2026-12-09T19:08:30Z"
     },
     "yomichan-dict-builder": {
